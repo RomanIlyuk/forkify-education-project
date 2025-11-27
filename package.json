@@ -1,0 +1,21 @@
+{
+  "name": "forkify",
+  "version": "1.0.0",
+  "description": "A JavaScript application for searching, viewing and bookmarking cooking recipes using the Forkify API",
+  "license": "ISC",
+  "author": "Roman Iliuk",
+  "scripts": {
+    "startParcel": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist --public-url ./ --no-optimize"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.1",
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "core-js": "^3.46.0",
+    "fraction.js": "^5.3.4",
+    "fractional": "^1.0.0",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
